@@ -2,6 +2,9 @@ FROM almalinux:9
 ARG course="Docker" \
     trainer="Sivakumar" \
     duration="10hrs"
+ENV course=${course} \
+    trainer=${trainer} \
+    duration=${duration}
 RUN echo "Course is: ${course}, trainer is: ${trainer}, duration is: ${duration}"
 CMD ["sleep", "300"]
 
