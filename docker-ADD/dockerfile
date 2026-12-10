@@ -1,0 +1,4 @@
+FROM almalinux:9
+ADD https://raw.githubusercontent.com/bharat88007/learn-shell/refs/heads/main/07-special_vars.sh /tmmp/
+ADD sample-1.tar /tmp/
+CMD ["sleep" , "300"]
