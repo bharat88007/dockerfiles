@@ -1,0 +1,6 @@
+FROM almalinux:9
+ARG course="Docker" \
+    trainer="Sivakumar" \
+    duration="10hrs"
+RUN echo "Course is: ${couse}, tainer is: ${trainer}, duration is: $(duration)
+
