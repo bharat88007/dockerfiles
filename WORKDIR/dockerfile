@@ -1,0 +1,6 @@
+FROM alamalinux:9
+RUN cd /tmp
+RUN mkdir docker
+WORKDIR /tmp/docker
+RUN echo "current directory is $(pwd)"
+CMD ["sleep", "300"]
